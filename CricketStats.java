@@ -3,6 +3,7 @@ import java.util.Scanner;
 public class CricketStats {
 
      public static void main(String[] args) {
+        //Declarations
        String [] stadium = {"KINGSMEAD", "ST GEORGES", "WANDERERS"};
        int [][] runs = new int [3][9];
        Scanner src = new Scanner(System.in);
@@ -12,7 +13,7 @@ public class CricketStats {
 
     for (int n = 0; n < 3; n++) {
         
-    
+    //Prompting the user
         System.out.print("Enter The Number of runs scored by Jacques Kallis at KINGSMEAD:"); 
         runs[n][0] = src.nextInt();
         System.out.print("Enter The Number of runs scored by Hashim Alma at KINGSMEAD: "); 
@@ -38,7 +39,7 @@ public class CricketStats {
         System.out.println("********************************");
         System.out.println("\t\t\t"
                 + "Jacques Kallis  \t\tHashim Amla  \t\tAB De Viliers");
-        
+        //Displaying everything
         for (int a = 0; a < stadium.length; a++) {
              System.out.print(stadium[a]);
              for (int inner = 0; inner < runs[a].length; inner++) {
